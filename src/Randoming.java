@@ -7,6 +7,9 @@ public class Randoming {
             for (int i = 0; i < 5; i++) {
                 array[i] = random.nextInt(100) + 1;
             }
+            for (int i = 0; i < 5; i++) {
+                System.out.print(array[i] + " ");
+            }
         }
 
 }
